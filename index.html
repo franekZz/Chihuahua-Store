@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chihuahua STORE</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-purple: #6c5ce7;
+            --dark-purple: #4834d4;
+            --bg-color: #0f0c29;
+            --text-gray: #a0a0a0;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Inter', sans-serif;
+            background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            text-align: center;
+        }
+
+        .container {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 3rem;
+            border-radius: 20px;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5);
+            max-width: 400px;
+            width: 90%;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 2rem;
+            background: linear-gradient(to right, #a29bfe, #6c5ce7);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .btn {
+            display: block;
+            width: 100%;
+            padding: 15px;
+            margin: 15px 0;
+            border: none;
+            border-radius: 10px;
+            font-size: 1rem;
+            font-weight: bold;
+            cursor: pointer;
+            transition: transform 0.2s, background 0.3s;
+            text-decoration: none;
+        }
+
+        .btn-main {
+            background-color: var(--primary-purple);
+            color: white;
+        }
+
+        .btn-main:hover {
+            background-color: var(--dark-purple);
+            transform: translateY(-2px);
+        }
+
+        .btn-app {
+            background-color: white;
+            color: var(--bg-color);
+        }
+
+        .btn-app:hover {
+            background-color: #f0f0f0;
+            transform: translateY(-2px);
+        }
+
+        .info-text {
+            color: var(--text-gray);
+            font-size: 0.9rem;
+            margin-top: -5px;
+        }
+
+        .input-key {
+            background: rgba(255, 255, 255, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            padding: 10px;
+            border-radius: 8px;
+            color: white;
+            width: 100%;
+            box-sizing: border-box;
+            margin-top: 10px;
+            outline: none;
+        }
+
+        .input-key::placeholder {
+            color: var(--text-gray);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Chihuahua STORE</h1>
+        
+        <a href="#" class="btn btn-main">Pobierz Chihuahua Store</a>
+        
+        <div style="margin-top: 30px;">
+            <a href="#" class="btn btn-app">Pobierz Chihuahua Store APP</a>
+            <p class="info-text">Dla androidów</p>
+            
+            <p class="info-text" style="margin-top: 20px;">Wpisz klucz aktywacyjny dla wersji APP</p>
+            <input type="text" class="input-key" placeholder="Klucz aktywacyjny...">
+        </div>
+    </div>
+
+</body>
+</html>
